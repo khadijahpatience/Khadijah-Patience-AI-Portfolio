@@ -44,7 +44,7 @@ A deep learning-based traffic sign recognition system that classifies road signs
 ### 🏠 Non-Mortgage Living Expense Estimation Engine
 **Course:** ITAI-2277 Artificial Intelligence Resources & References
 
-An AI-powered estimation system that predicts non-mortgage living expenses using household and demographic inputs.
+An AI-powered estimation system that predicts non-mortgage living expenses using household and demographic inputs. GROUP PROJECT.
 
 **Technologies:** Python, Machine Learning, Data Analysis
 
@@ -56,7 +56,7 @@ An AI-powered estimation system that predicts non-mortgage living expenses using
 ### 🤖 AI Agent Creation
 **Course:** ITAI-2376 Deep Learning
 
-An intelligent AI agent capable of responding to user requests, processing information, and demonstrating autonomous task execution.
+An intelligent AI agent capable of responding to user requests, processing information, and demonstrating autonomous task execution. GROUP PROJECT.
 
 **Technologies:** Python, Deep Learning, NLP, AI Agents
 
@@ -68,7 +68,7 @@ An intelligent AI agent capable of responding to user requests, processing infor
 ### 🌲 Domain-Specific AI Assistant: Random Forest
 **Course:** ITAI-2377 Data Science
 
-A specialized AI assistant powered by Random Forest machine learning models to provide predictions and decision support within a selected problem domain.
+A specialized AI assistant powered by Random Forest machine learning models to provide predictions and decision support within a selected problem domain. GROUP PROJECT.
 
 **Technologies:** Python, Scikit-Learn, Random Forest, Data Science
 
