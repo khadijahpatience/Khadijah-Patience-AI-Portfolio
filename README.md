@@ -53,22 +53,22 @@ An AI-powered estimation system that predicts non-mortgage living expenses using
 
 ---
 
-### 🤖 AI Agent Creation
+### 🤖 AI Agent Creation- Number Coach
 **Course:** ITAI-2376 Deep Learning
 
-An intelligent AI agent capable of responding to user requests, processing information, and demonstrating autonomous task execution. GROUP PROJECT.
+Number Coach is a command-driven arithmetic learning companion designed to help students practice and improve their math skills. The application generates arithmetic exercises, provides hints, evaluates answers, tracks learner progress, and adapts difficulty levels based on performance.
 
 **Technologies:** Python, Deep Learning, NLP, AI Agents
 
 🔗 Repository:
-[Khadijah-Patience-AIAgentCreation-ITAI2376](LINK)
+[Khadijah-Patience-AIAgentCreation-ITAI2376](https://github.com/khadijahpatience/AI-Agent-Creation--Number-Coach)
 
 ---
 
 ### 🌲 Domain-Specific AI Assistant: MedBear AI Medication Companion
 **Course:** ITAI-2377 Data Science
 
-A specialized AI assistant powered by Random Forest machine learning models to provide predictions and decision support within a selected problem domain. GROUP PROJECT.
+A specialized AI assistant powered by machine learning models to provide predictions and decision support within a selected problem domain. GROUP PROJECT.
 
 **Technologies:** Python, Scikit-Learn, Random Forest, Data Science
 
