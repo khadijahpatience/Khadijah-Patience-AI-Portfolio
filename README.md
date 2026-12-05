@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am an Applied Artificial Intelligence student at Houston Community College with interests in machine learning, deep learning, computer vision, data science, and AI agent development.
+I have earned my Associate of Applied Science in Artificial Intelligence & Robotics, and currently pursing my Bachelors Degree as a student at Houston City College. I have interests in machine learning, deep learning, computer vision, data science, and AI agent development. My specific interest include using AI to make Texas roads safer for all drivers, and creating useful applications that can help make life easier for all.
 
 This portfolio highlights selected projects completed throughout the Applied AI program and demonstrates practical applications of artificial intelligence across multiple domains.
 
@@ -37,7 +37,7 @@ A deep learning-based traffic sign recognition system that classifies road signs
 **Technologies:** Python, TensorFlow, CNNs, OpenCV
 
 🔗 Repository:
-[Khadijah-Patience-TrafficSignGuardian-ITAI1378](LINK)
+[Khadijah-Patience-TrafficSignGuardian-ITAI1378](https://github.com/khadijahpatience/Khadjah-TrafficSign-Guardian/tree/main)
 
 ---
 
@@ -49,7 +49,7 @@ An AI-powered estimation system that predicts non-mortgage living expenses using
 **Technologies:** Python, Machine Learning, Data Analysis
 
 🔗 Repository:
-[Khadijah-Patience-ExpenseEstimationEngine-ITAI2277](LINK)
+[Khadijah-Patience-ExpenseEstimationEngine-ITAI2277](https://github.com/khadijahpatience/ITAI-2277-Group5-Capstone-Project/tree/main)
 
 ---
 
