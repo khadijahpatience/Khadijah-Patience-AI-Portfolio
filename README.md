@@ -65,7 +65,7 @@ An intelligent AI agent capable of responding to user requests, processing infor
 
 ---
 
-### 🌲 Domain-Specific AI Assistant: Random Forest
+### 🌲 Domain-Specific AI Assistant: MedBear AI Medication Companion
 **Course:** ITAI-2377 Data Science
 
 A specialized AI assistant powered by Random Forest machine learning models to provide predictions and decision support within a selected problem domain. GROUP PROJECT.
